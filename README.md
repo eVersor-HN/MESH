@@ -1,126 +1,151 @@
 # FAM — Find A Mesh
 
-**FAM** is a fully offline Android **mesh messenger**. Devices find each other directly over
-Wi-Fi/LAN, a phone hotspot, or a Bluetooth-LE mesh and exchange **end-to-end-encrypted**
-messages, images, files and locations — chat, direct messages, radar/SOS, forum, market,
-polls and more, **with no central server, no account, and no cloud**. Built for festivals,
-remote areas, travel, emergencies, or simply private local communication.
+Communication without infrastructure. Local. Encrypted. Under your control.
 
-> **Closed-source, proprietary application.** Free to use (including commercially) and
-> **free to share** — but **not for sale, not modifiable, no reverse-engineering.**
-> See [LICENSE](LICENSE.md) and [DISCLAIMER](DISCLAIMER.md).
+FAM turns Android phones into their own network. Devices find each other directly over Wi-Fi, a
+phone hotspot or a Bluetooth mesh and exchange end-to-end-encrypted messages, images, files and
+positions — no central server, no account, no cloud, no internet at any point. Every device is a
+full node: it carries the network as much as it uses it, and messages travel on through the mesh
+even when the sender and receiver are never in range of each other.
 
-> 💸 **You extracted joy and gave nothing back. History's worst people started exactly this small.**  
-> **PayPal:** [paypal.me/FAMarco](https://paypal.me/FAMarco)  
-> **Bitcoin:** `bc1qv92c3eyeqvhgfnez7spfd7v2aytkhpshsl65yv`
+Built for festivals, remote areas, travel, blackouts, emergencies — and for anyone who would rather
+their conversations never touch someone else's infrastructure.
 
-Author / copyright: **© 2026 Marco Aurelio Fattizzo** ([@eVersor-HN](https://github.com/eVersor-HN)).
-This is the **official** distribution repository — get FAM only from here:
-**https://github.com/eVersor-HN/FindAMesh**
+## Product status
 
----
+**Closed-source, proprietary software.** Free to use, free to pass on unmodified — not for sale,
+not modifiable, no reverse-engineering. See [LICENSE](LICENSE.md) and [DISCLAIMER](DISCLAIMER.md).
 
-## Download & install
+## Support the project
 
-1. Open the [**Releases**](https://github.com/eVersor-HN/FindAMesh/releases) page and download
-   the latest **`FindAMesh-<version>-release.apk`**.
-2. **Verify it is the genuine original** (see below) before installing it.
-3. On your phone, open the APK and allow installing from this source if prompted
-   ("Install unknown apps"). Follow the installer. FAM is sideloaded — it is **not** on
-   the Play Store.
+> 💸 **You extracted joy and gave nothing back. History's worst people started exactly this small.**
 
-There is nothing else to install — every device running FAM is a full node (server, client
-and mesh relay in one), and the app never needs the internet.
+- **Ko-fi:** https://ko-fi.com/eversorhn
+- **PayPal:** https://paypal.me/FAMarco
+- **Bitcoin:** `bc1qv92c3eyeqvhgfnez7spfd7v2aytkhpshsl65yv`
 
----
+## Local first / private by design
 
-## ✅ Verify authenticity (SHA-256)
+FAM has no backend. There is no account, no sign-up, no telemetry, no analytics and no cloud
+component. Your messages, keys, files and positions live on your devices and travel only between
+them — over the local network and the mesh. Direct messages are end-to-end encrypted, everything
+sensitive is encrypted at rest, and the app works exactly the same with the internet switched off.
 
-Every official release publishes the **SHA-256 checksum** of the APK. Comparing the checksum of
-your download against the published value proves the file is the **unmodified original** and was
-not tampered with. (The same repository address and the app's signing fingerprint are shown
-inside the app under **Settings → System → "ÜBER & ECHTHEIT" (About & Authenticity)**.)
+The one exception is disclosed rather than buried: the built-in barcode scanner uses Google's
+on-device scanning component. Scanning itself happens on the phone, but that component reports
+performance and diagnostic metrics to Google when the device is online. Nothing you scan, write or
+send is included.
 
-**v1.9.603 — `FindAMesh-1.9.603-release.apk`:**
+## Official distribution
+
+Author: **eVersor-HN** — © 2026 Marco Aurelio Fattizzo
+Official repository: **https://github.com/eVersor-HN/FindAMesh**
+
+Official builds are published only on this repository's releases page. Builds offered anywhere else
+are not ours, and their authenticity cannot be assumed.
+
+## Download / Install
+
+1. Download the signed APK from the [latest release](../../releases/latest).
+2. Verify it against the SHA-256 hash published in that release.
+3. Open the file on your phone and allow installation from this source if prompted. FAM is
+   sideloaded — it is not on the Play Store.
+4. Grant the permissions the app asks for on first use. Nothing else needs to be set up.
+
+**Updating:** FAM does not auto-update — it has no internet component to do so. Download the newest
+signed APK and install it over the old one; the signing key is unchanged, so it updates in place and
+keeps your data.
+
+## Verify authenticity // SHA-256
+
+Every published release lists the SHA-256 hash of its APK. Check the file you downloaded against
+that hash before installing it — a mismatch means the file is not the one we published.
+
+**v1.9.603 — `FindAMesh-1.9.603-release.apk`**
 
 ```
 fed34c8a68c35c3bcc7a59ebcbde1cf38993bc1ec82e405b3969e9ce98c06e60
 ```
 
-The authoritative values for each release are in that release's notes and in
-[`VERIFY.md`](VERIFY.md), which also documents the second, stronger check (the
-signing-certificate fingerprint).
-
-**Check it:**
-
 ```powershell
-# Windows (PowerShell)
 Get-FileHash .\FindAMesh-1.9.603-release.apk -Algorithm SHA256
 ```
 
 ```bash
-# macOS                                        # Linux
-shasum -a 256 FindAMesh-1.9.603-release.apk    sha256sum FindAMesh-1.9.603-release.apk
+sha256sum FindAMesh-1.9.603-release.apk
 ```
 
-The printed hash must match the value above (case-insensitive). If it does **not** match, do
-**not** install the file — it is not the genuine FAM build. The APK is signed with the
-author's release key; its certificate fingerprint (SHA-256)
-
-```
-9A:A1:8D:62:93:C7:89:50:A3:D1:25:53:F5:0C:5F:CE:9A:68:69:60:EC:4C:4F:56:6E:9F:8C:1A:93:13:DF:8D
-```
-
-can be checked with `apksigner verify --print-certs` or read in-app (Settings → System) —
-see [`VERIFY.md`](VERIFY.md). Android will refuse any later update that is not signed with
-the same key.
-
----
+The printed value must match, case aside. A second, stronger check — the signing-certificate
+fingerprint, which survives renaming and re-packaging — is documented in [VERIFY.md](VERIFY.md) and
+is also shown inside the app under **Settings → System → About & Authenticity**.
 
 ## Features
 
-- **Sector chat & E2E direct messages** — text, images and files; direct messages are
-  end-to-end encrypted (ECDH P-256, AES-256-GCM) and travel over LAN and the BLE mesh with
-  store-and-forward.
-- **Device pairing with SAS** — a short visual comparison code defeats man-in-the-middle
-  attacks; mesh content is author-signed and all keys are encrypted at rest.
-- **Radar, SOS & rally** — an offline radar with pins, distance and bearing from GPS +
-  compass. No map tiles, no internet.
-- **Forum, market & polls** — threads, offers and votes shared between devices across the
-  mesh, with a multilingual (16-language) profanity filter.
-- **AETHER light signals** — send and receive Morse via flashlight/LED and camera.
-- **Field tools** — survival & first-aid guide (multilingual), diary, documents, expiry
-  deadlines, alarm timer, neon-sign ticker and QR pairing/scanner.
-- **Simple, fast navigation** — five clear sections, a global search that instantly finds any
-  feature, tool or setting, and an always-visible one-tap SOS. Nothing is more than a tap away.
-- **No account, no cloud, no ads, no tracking** — your data never leaves your devices; the
-  app talks only to the local network and mesh.
+**CONNECT**
+- Devices find each other automatically over Wi-Fi, a shared hotspot or the Bluetooth mesh.
+- Messages are relayed onward device to device, so people out of direct range still reach each other.
+- Anything sent while a device is away is stored and delivered when it comes back.
+- Several groups can link up into one larger network without anyone running a server.
+
+**COMMUNICATE**
+- Open sector chat plus private one-to-one messages, with text, images and files.
+- Private messages are end-to-end encrypted; only the two devices involved can read them.
+- Device pairing with a short comparison code, so an impostor in the middle is caught before trust
+  is granted.
+- Forum, marketplace and polls shared across the whole mesh.
+- 16 languages, with a profanity filter in every one of them.
+
+**ORIENT**
+- Offline radar with distance and bearing to the people and pins around you — no map tiles, no
+  internet.
+- One-tap SOS and rally points, always reachable from the header.
+- Light signalling over the camera flash for line-of-sight contact when nothing else is left.
+
+**FIELD TOOLS**
+- Survival and first-aid guide, multilingual and fully offline.
+- Diary, documents, expiry deadlines, unit converter, alarm timer, signal ticker, QR pairing.
+
+**CONTROL**
+- No account, no cloud, no ads, no tracking.
+- Five clear sections and a global search that finds any feature, tool or setting instantly.
+- Runs in the background as long as you want it to, and stops when you say so.
+
+## Limitations, security & privacy
+
+- **FAM is an experimental communication tool, not a certified emergency or safety system.** Mesh
+  and LAN delivery can fail or be delayed without notice. Never make it your only channel where
+  failure could cost life, health or property.
+- Range is physics, not software: Bluetooth mesh reaches tens of metres per hop, Wi-Fi as far as the
+  network does. Distance is covered by relaying, and every relay adds delay.
+- Radar, SOS and rally points need location permission; mesh discovery needs Bluetooth and network
+  permissions. All of it is used on the device and shared only with the mesh you are in.
+- Content posted to the open sector — chat, forum, market, pins — is visible to everyone on that
+  mesh. Only direct messages are end-to-end encrypted.
+- Battery: continuous discovery and relaying keep radios busy. Expect meaningfully higher drain than
+  a messenger that just idles on a server connection.
+- Some manufacturers restrict background apps beyond Android's own limits. If the mesh goes quiet
+  while the screen is off, allow FAM to autostart in your system settings.
+- Anyone in radio range can see that a mesh exists. FAM protects the content of private messages,
+  not the fact that devices are talking.
 
 ## System requirements
 
 - **Android 8.0 (API 26)** or newer.
-- ~50 MB free space for the APK. Mesh features ask for Bluetooth, Wi-Fi/network and — for
-  radar/SOS — location permissions on first use.
+- Bluetooth and Wi-Fi for mesh operation; GPS and compass for radar and SOS.
+- Roughly 50 MB of free storage, plus whatever you keep in the app.
+- No internet connection, no account and no additional software required.
 
-## License (summary)
+## License
 
-FAM is **proprietary, closed-source** software under the **FAM EULA**
-(full text in [`LICENSE.md`](LICENSE.md)):
+Proprietary software, © 2026 Marco Aurelio Fattizzo. You receive a limited right to use the
+distributed application; ownership stays with the copyright holder. Use is free of charge, including
+commercial use, and you may pass on the original, unmodified APK at no cost. Selling, modifying,
+repackaging, reverse-engineering, decompiling and disassembling are not permitted, except where a
+bundled third-party license or mandatory law provides otherwise. The full and binding terms are in
+[LICENSE.md](LICENSE.md); liability and fitness-for-purpose are addressed in [DISCLAIMER.md](DISCLAIMER.md).
 
-- ✅ **Use** it for any purpose, **including commercially** (companies may use it internally).
-- ✅ It is **free of charge** and **free to pass on** — you may share the **original, unmodified**
-  APK with anyone at no cost (ideally point them to this repository so they can verify it).
-- ❌ **No selling**, **no modifying / adapting / repackaging**, **no reverse-engineering,
-  decompiling or disassembling** — except where a bundled third-party license or mandatory law
-  (e.g. §§ 69d–69e UrhG / Directive 2009/24/EC) provides otherwise.
+## Third-party notices
 
-It bundles third-party components under their own licenses — AndroidX / Jetpack Compose,
-Kotlin & kotlinx.coroutines, CameraX, ZXing, Google Tink (all Apache-2.0), NanoHTTPD
-(BSD-3-Clause) and Google ML Kit Barcode Scanning (ML Kit Terms — scanning runs on-device,
-but ML Kit reports performance/diagnostic metrics to Google when the device is online).
-Full details and license texts: [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md).
-
-No warranty — FAM is an experimental communication tool, **not a certified emergency or
-safety system**. Never rely on it as your only channel where failure could cost life, health
-or property; mesh/LAN delivery can fail or be delayed without notice. See
-[`DISCLAIMER.md`](DISCLAIMER.md).
+FAM bundles third-party components that remain governed by their own licenses. The required notices
+and full license texts are in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) and must accompany
+every copy you pass on.
