@@ -1,11 +1,11 @@
 # End User License Agreement (EULA)
 
-**FAM — Find A Mesh**
+**MESH**
 Copyright © 2026 **Marco Aurelio Fattizzo**. All rights reserved.
 
 This End User License Agreement ("Agreement") is a legal agreement between you (either an
 individual or a single legal entity, "You") and **Marco Aurelio Fattizzo** ("Licensor")
-for the FAM — Find A Mesh software application, including the compiled application package
+for the MESH software application, including the compiled application package
 (APK) and any accompanying materials (collectively, the "Software").
 
 By downloading, installing, or using the Software, You agree to be bound by this Agreement.
@@ -15,7 +15,7 @@ By downloading, installing, or using the Software, You agree to be bound by this
 
 ## 1. Definitions
 
-- **"Software"** means the FAM — Find A Mesh application in object/binary form as published by
+- **"Software"** means the MESH application in object/binary form as published by
   the Licensor, together with its documentation and any updates the Licensor may provide.
 - **"Use"** means to install and run the Software on a compatible device for its intended purpose.
 
@@ -73,7 +73,7 @@ all intellectual-property rights therein. This Agreement does not transfer any o
 ## 6. Third-Party Components
 
 The Software includes third-party open-source components licensed under their own terms. Those terms
-are acknowledged in **[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)** and govern those components
+are acknowledged in **[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)** and govern those components
 to the extent of any conflict with this Agreement.
 
 ## 7. No Warranty
@@ -108,7 +108,7 @@ and without prejudice to any mandatory consumer-protection provisions of Your co
 
 ## 12. Entire Agreement; Severability
 
-This Agreement (together with the DISCLAIMER and THIRD-PARTY-NOTICES) is the entire agreement between
+This Agreement (together with the DISCLAIMER and THIRD_PARTY_NOTICES) is the entire agreement between
 You and the Licensor regarding the Software. If any provision is held unenforceable, the remaining
 provisions remain in full force, and the unenforceable provision shall be replaced by an enforceable
 one that most closely reflects the original intent.
@@ -116,4 +116,4 @@ one that most closely reflects the original intent.
 ---
 
 **Contact / rights holder:** Marco Aurelio Fattizzo
-**Official distribution:** https://github.com/eVersor-HN/FindAMesh
+**Official distribution:** https://github.com/eVersor-HN/MESH

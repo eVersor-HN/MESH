@@ -1,6 +1,6 @@
 # Third-Party Notices
 
-FAM — Find A Mesh is proprietary software (see [LICENSE.md](LICENSE.md)). It incorporates the
+MESH is proprietary software (see [LICENSE](LICENSE)). It incorporates the
 following third-party open-source components, each governed by its own license. These notices are
 provided in good-faith compliance with those licenses. All trademarks are the property of their
 respective owners.
@@ -26,8 +26,8 @@ serves as the user disclosure of Google's processing of ML Kit metrics data.
 ## Bundled media
 
 The music tracks and all other artwork, sounds, and text bundled with the app are original
-works created for FAM (in part AI-generated) and are owned by the author. They contain no
-third-party material and are covered by the FAM EULA, not by any third-party license.
+works created for MESH (in part AI-generated) and are owned by the author. They contain no
+third-party material and are covered by the MESH EULA, not by any third-party license.
 
 ## License texts
 

@@ -1,9 +1,9 @@
 # Disclaimer — Warranty and Liability
 
-**FAM — Find A Mesh**
+**MESH**
 Copyright © 2026 **Marco Aurelio Fattizzo**. All rights reserved.
 
-This Disclaimer forms part of the [EULA](LICENSE.md). Capitalized terms have the meaning given there.
+This Disclaimer forms part of the [EULA](LICENSE). Capitalized terms have the meaning given there.
 
 ---
 
@@ -19,7 +19,7 @@ error-free, or that it will meet Your requirements, nor that any defects will be
 
 ## 2. Nature of the Software — Communications and Safety
 
-FAM is an experimental, offline-first, peer-to-peer communication tool. It is **NOT** a certified,
+MESH is an experimental, offline-first, peer-to-peer communication tool. It is **NOT** a certified,
 guaranteed, or emergency-grade communication or safety system.
 
 - **Do not rely on it as Your sole or primary means of communication in any situation where failure
@@ -67,7 +67,7 @@ occurring damage.
 ## 6. Third-Party Components and Services
 
 The Software includes third-party open-source components (see
-[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)), which are provided by their respective authors
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)), which are provided by their respective authors
 without warranty. The Licensor is not responsible for third-party components, networks, devices, or
 services outside the Licensor's reasonable control.
 
